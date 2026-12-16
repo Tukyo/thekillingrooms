@@ -1,0 +1,68 @@
+name: Global Stats
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch global stats from Steam
+        env:
+          STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
+        run: |
+          names=(
+            TOTAL_DEATHS
+            TOTAL_ESCAPES
+            TOTAL_TIME_ALIVE
+            TOTAL_DOORS
+            DEATHS_SUICIDE
+            DEATHS_MONSTER
+            DEATHS_SACRIFICE
+            DEATHS_KILLING_ROOM
+            DEATHS_BLOOD_LOSS
+            DEATHS_GLITCH
+            PLAYERS_DRAFTED
+            PLAYERS_ESCAPED
+          )
+
+          query="key=${STEAM_WEB_API_KEY}&appid=2437830&count=${#names[@]}"
+          for i in "${!names[@]}"; do query+="&name%5B$i%5D=${names[$i]}"; done
+
+          curl -fsS "https://partner.steam-api.com/ISteamUserStats/GetGlobalStatsForGame/v1/?$query" -o stats.json
+          curl -fsS "https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=2437830" -o achievements.json
+          curl -fsS "https://partner.steam-api.com/ISteamUserStats/GetSchemaForGame/v2/?key=${STEAM_WEB_API_KEY}&appid=2437830" -o schema.json
+
+          mkdir -p data
+          jq -n \
+            --slurpfile stats stats.json \
+            --slurpfile achievements achievements.json \
+            --slurpfile schema schema.json \
+            '(($achievements[0].achievementpercentages.achievements // []) | map({(.name): (.percent | tonumber)}) | add // {}) as $percents
+            | {
+              stats: ($stats[0].response.globalstats | map_values(.total | tonumber)),
+              achievements: [($schema[0].game.availableGameStats.achievements // [])[] | {
+                id: .name,
+                name: .displayName,
+                description: (.description // ""),
+                icon: .icon,
+                hidden: (.hidden == 1),
+                percent: ($percents[.name] // 0)
+              }]
+            }' > data/global-stats.json
+
+      - name: Commit if the numbers changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/global-stats.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update global stats"
+          git push

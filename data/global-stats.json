@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "TOTAL_DEATHS": 0,
+    "TOTAL_ESCAPES": 0,
+    "TOTAL_TIME_ALIVE": 0,
+    "TOTAL_DOORS": 0,
+    "DEATHS_SUICIDE": 0,
+    "DEATHS_MONSTER": 0,
+    "DEATHS_SACRIFICE": 0,
+    "DEATHS_KILLING_ROOM": 0,
+    "DEATHS_BLOOD_LOSS": 0,
+    "DEATHS_GLITCH": 0,
+    "PLAYERS_DRAFTED": 0,
+    "PLAYERS_ESCAPED": 0
+  },
+  "achievements": []
+}
