@@ -13,5 +13,174 @@
     "PLAYERS_DRAFTED": 0,
     "PLAYERS_ESCAPED": 0
   },
-  "achievements": []
+  "achievements": [
+    {
+      "id": "trueNeutral",
+      "name": "True Neutral",
+      "description": "Escape The Killing Rooms without help",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/40d029f9b71174790e683262c334c731102a5616.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "lawfulGood",
+      "name": "Lawful Good",
+      "description": "Escape and stop The Killing Rooms",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/35837f58fc842bf74f34805f7bc94e5a5c97c4ce.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "lawfulEvil",
+      "name": "Lawful Evil",
+      "description": "Escape and become Midas employee of the month",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/a747a7775fc8f2d902f016bdbc0b8ae82811195b.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "chaoticEvil",
+      "name": "Chaotic Evil",
+      "description": "Die 999 times",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/a21c5720679db1b1a5dc1498bea80a4694491c65.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "deathComesEasy",
+      "name": "Death Comes Easy",
+      "description": "Die in every room",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/5ed10cef1398a781bd285155cc9ce3a6ca02900a.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "iQ",
+      "name": "666 IQ",
+      "description": "Survive 6 rounds in the \"Simon Says\" killing room",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/f8d1d01d0a735ea6eaad4f47c19503e9295e3631.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "elevatorAscend",
+      "name": "Wait... This Thing Goes Up??",
+      "description": "Use the elevator to ascend",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/f49780f22ea48d3d4c787f4aabcc83892385f375.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "uglyMofo",
+      "name": "Ugly Mofo",
+      "description": "Die to every monster",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/f3c8e33089fba2b3c19683938d522105e830f96b.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "whoLeftThisHere",
+      "name": "I Wonder Who Left This Here?",
+      "description": "Find a pickup left by another contestant",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/80a2539465b99843e776964cd86c564fdaf4e209.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "unfamiliarVoice",
+      "name": "An Unfamiliar Voice",
+      "description": "\"Meet\" Veronica May",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/def24a0dd576c6d6c5711fa60e68f8e35b36c77a.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "portalToHell",
+      "name": "Portal To Hell",
+      "description": "Travel to B666 and die to the black hole",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/3746e78ef223f491a4abe7196dfb25171fb5641f.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "upgrade",
+      "name": "Upgrade (2018)",
+      "description": "Upgrade the keycard for the first time",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/f0b6915bb21a69f0b3089995e085d617fee8250b.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "celebrityStatus",
+      "name": "Celebrity Status",
+      "description": "Achieve the highest access level for the keycard",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/3ead4b4d91dec8c378e82a382ff004a5b8119788.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "hackermans",
+      "name": "Hackermans",
+      "description": "Hack any payload",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/8ea9ea75a8ade2c3b266344eea8f5224cd029293.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "hackThePlanet",
+      "name": "Hack the Planet!",
+      "description": "Hack the highest difficulty payload without failing ",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/15bb0493cc3bd5179ad6aea74212951f7e12ea1a.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "password",
+      "name": "Password",
+      "description": "Obtain the network password",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/094809223cfc994574f3f998173669aedeb56954.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "looper",
+      "name": "Looper",
+      "description": "Successfully loop more than once in a single run",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/fc0a91999cc288118e88a0e398cacebda327461f.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "sacrificialLamb",
+      "name": "Sacrificial Lamb",
+      "description": "Sacrifice yourself to Grod",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/5a89e14646154f38235199e3f04c8b3bb32509d2.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder",
+      "description": "See every room",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/a2ce6925bb626c3aadcc49055154dc7f0d00796d.jpg",
+      "hidden": false,
+      "percent": 0
+    },
+    {
+      "id": "lightsOut",
+      "name": "Fuck You Thomas Edison",
+      "description": "Loop in total darkness",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/7e29003294f5c85ff8a3ee8adea5c07115edc707.jpg",
+      "hidden": true,
+      "percent": 0
+    },
+    {
+      "id": "noFlashlight",
+      "name": "Pitch Black",
+      "description": "Don’t be afraid of the dark. Be afraid of what’s in the dark.",
+      "icon": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2437830/9b194856eea0e06439d1681644d32ad3e6e41d9e.jpg",
+      "hidden": false,
+      "percent": 0
+    }
+  ]
 }
